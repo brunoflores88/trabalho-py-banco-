@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x><y>0</y><width>900</width><height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AutoCenter Pro - Gestão</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect><x>10</x><y>10</y><width>880</width><height>670</height></rect>
+    </property>
+    <property name="currentIndex"><number>0</number></property>
+
+    <!-- ABA CLIENTES -->
+    <widget class="QWidget" name="tab_clientes">
+     <attribute name="title"><string>Gestão de Clientes</string></attribute>
+     <widget class="QLabel" name="lbl_titulo1">
+      <property name="geometry"><rect><x>40</x><y>20</y><width>300</width><height>30</height></rect></property>
+      <property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property>
+      <property name="text"><string>Módulo de Clientes</string></property>
+     </widget>
+     
+     <widget class="QLabel" name="lbl_n"><property name="geometry"><rect><x>40</x><y>70</y><width>100</width><height>20</height></rect></property><property name="text"><string>Nome Completo:</string></property></widget>
+     <widget class="QLineEdit" name="inp_nome"><property name="geometry"><rect><x>150</x><y>70</y><width>350</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_c"><property name="geometry"><rect><x>40</x><y>110</y><width>100</width><height>20</height></rect></property><property name="text"><string>Documento (CPF):</string></property></widget>
+     <widget class="QLineEdit" name="inp_cpf"><property name="geometry"><rect><x>150</x><y>110</y><width>200</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_t"><property name="geometry"><rect><x>40</x><y>150</y><width>100</width><height>20</height></rect></property><property name="text"><string>Telefone Celular:</string></property></widget>
+     <widget class="QLineEdit" name="inp_tel"><property name="geometry"><rect><x>150</x><y>150</y><width>200</width><height>25</height></rect></property></widget>
+
+     <widget class="QPushButton" name="btn_add_cli"><property name="geometry"><rect><x>40</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>➕ ADICIONAR</string></property></widget>
+     <widget class="QPushButton" name="btn_ver_cli"><property name="geometry"><rect><x>180</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>🔄 ATUALIZAR</string></property></widget>
+     <widget class="QPushButton" name="btn_del_cli"><property name="geometry"><rect><x>320</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>❌ APAGAR</string></property></widget>
+
+     <widget class="QTableWidget" name="grid_clientes"><property name="geometry"><rect><x>40</x><y>260</y><width>800</width><height>360</height></rect></property></widget>
+    </widget>
+
+    <!-- ABA VEICULOS -->
+    <widget class="QWidget" name="tab_veiculos">
+     <attribute name="title"><string>Frota / Veículos</string></attribute>
+     <widget class="QLabel" name="lbl_titulo2">
+      <property name="geometry"><rect><x>40</x><y>20</y><width>300</width><height>30</height></rect></property>
+      <property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property>
+      <property name="text"><string>Módulo de Veículos</string></property>
+     </widget>
+     
+     <widget class="QLabel" name="lbl_ma"><property name="geometry"><rect><x>40</x><y>70</y><width>80</width><height>20</height></rect></property><property name="text"><string>Fabricante:</string></property></widget>
+     <widget class="QLineEdit" name="inp_marca"><property name="geometry"><rect><x>130</x><y>70</y><width>200</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_mo"><property name="geometry"><rect><x>40</x><y>110</y><width>80</width><height>20</height></rect></property><property name="text"><string>Modelo:</string></property></widget>
+     <widget class="QLineEdit" name="inp_modelo"><property name="geometry"><rect><x>130</x><y>110</y><width>200</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_pl"><property name="geometry"><rect><x>40</x><y>150</y><width>80</width><height>20</height></rect></property><property name="text"><string>Placa:</string></property></widget>
+     <widget class="QLineEdit" name="inp_placa"><property name="geometry"><rect><x>130</x><y>150</y><width>150</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_id_dono"><property name="geometry"><rect><x>350</x><y>150</y><width>80</width><height>20</height></rect></property><property name="text"><string>ID do Dono:</string></property></widget>
+     <widget class="QLineEdit" name="inp_dono_id"><property name="geometry"><rect><x>430</x><y>150</y><width>100</width><height>25</height></rect></property></widget>
+
+     <widget class="QPushButton" name="btn_add_vei"><property name="geometry"><rect><x>40</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>➕ ADICIONAR</string></property></widget>
+     <widget class="QPushButton" name="btn_ver_vei"><property name="geometry"><rect><x>180</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>🔄 ATUALIZAR</string></property></widget>
+     <widget class="QPushButton" name="btn_del_vei"><property name="geometry"><rect><x>320</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>❌ APAGAR</string></property></widget>
+
+     <widget class="QTableWidget" name="grid_veiculos"><property name="geometry"><rect><x>40</x><y>260</y><width>800</width><height>360</height></rect></property></widget>
+    </widget>
+
+    <!-- ABA SERVIÇOS -->
+    <widget class="QWidget" name="tab_servicos">
+     <attribute name="title"><string>Catálogo de Serviços</string></attribute>
+     <widget class="QLabel" name="lbl_titulo3">
+      <property name="geometry"><rect><x>40</x><y>20</y><width>300</width><height>30</height></rect></property>
+      <property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property>
+      <property name="text"><string>Catálogo de Manutenção</string></property>
+     </widget>
+     
+     <widget class="QLabel" name="lbl_tit"><property name="geometry"><rect><x>40</x><y>70</y><width>100</width><height>20</height></rect></property><property name="text"><string>Nome do Serviço:</string></property></widget>
+     <widget class="QLineEdit" name="inp_serv_titulo"><property name="geometry"><rect><x>150</x><y>70</y><width>300</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_det"><property name="geometry"><rect><x>40</x><y>110</y><width>100</width><height>20</height></rect></property><property name="text"><string>Detalhes:</string></property></widget>
+     <widget class="QLineEdit" name="inp_serv_detalhe"><property name="geometry"><rect><x>150</x><y>110</y><width>400</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_prc"><property name="geometry"><rect><x>40</x><y>150</y><width>100</width><height>20</height></rect></property><property name="text"><string>Valor Total (R$):</string></property></widget>
+     <widget class="QLineEdit" name="inp_serv_preco"><property name="geometry"><rect><x>150</x><y>150</y><width>150</width><height>25</height></rect></property></widget>
+
+     <widget class="QPushButton" name="btn_add_serv"><property name="geometry"><rect><x>40</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>➕ ADICIONAR</string></property></widget>
+     <widget class="QPushButton" name="btn_ver_serv"><property name="geometry"><rect><x>180</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>🔄 ATUALIZAR</string></property></widget>
+     <widget class="QPushButton" name="btn_del_serv"><property name="geometry"><rect><x>320</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>❌ APAGAR</string></property></widget>
+
+     <widget class="QTableWidget" name="grid_servicos"><property name="geometry"><rect><x>40</x><y>260</y><width>800</width><height>360</height></rect></property></widget>
+    </widget>
+
+    <!-- ABA ORDENS DE SERVIÇO -->
+    <widget class="QWidget" name="tab_os">
+     <attribute name="title"><string>Gerenciamento O.S.</string></attribute>
+     <widget class="QLabel" name="lbl_titulo4">
+      <property name="geometry"><rect><x>40</x><y>20</y><width>350</width><height>30</height></rect></property>
+      <property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property>
+      <property name="text"><string>Controle de Ordens de Serviço</string></property>
+     </widget>
+     
+     <widget class="QLabel" name="lbl_dt"><property name="geometry"><rect><x>40</x><y>70</y><width>60</width><height>20</height></rect></property><property name="text"><string>Data:</string></property></widget>
+     <widget class="QLineEdit" name="inp_os_data"><property name="geometry"><rect><x>100</x><y>70</y><width>150</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_st"><property name="geometry"><rect><x>280</x><y>70</y><width>60</width><height>20</height></rect></property><property name="text"><string>Situação:</string></property></widget>
+     <widget class="QLineEdit" name="inp_os_situacao"><property name="geometry"><rect><x>340</x><y>70</y><width>200</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_cl"><property name="geometry"><rect><x>40</x><y>110</y><width>70</width><height>20</height></rect></property><property name="text"><string>ID Cliente:</string></property></widget>
+     <widget class="QLineEdit" name="inp_os_cli"><property name="geometry"><rect><x>110</x><y>110</y><width>100</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_ve"><property name="geometry"><rect><x>250</x><y>110</y><width>70</width><height>20</height></rect></property><property name="text"><string>ID Veículo:</string></property></widget>
+     <widget class="QLineEdit" name="inp_os_vei"><property name="geometry"><rect><x>320</x><y>110</y><width>100</width><height>25</height></rect></property></widget>
+
+     <widget class="QLabel" name="lbl_cu"><property name="geometry"><rect><x>40</x><y>150</y><width>80</width><height>20</height></rect></property><property name="text"><string>Custo (R$):</string></property></widget>
+     <widget class="QLineEdit" name="inp_os_custo"><property name="geometry"><rect><x>120</x><y>150</y><width>150</width><height>25</height></rect></property></widget>
+
+     <widget class="QPushButton" name="btn_add_os"><property name="geometry"><rect><x>40</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>➕ ADICIONAR</string></property></widget>
+     <widget class="QPushButton" name="btn_ver_os"><property name="geometry"><rect><x>180</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>🔄 ATUALIZAR</string></property></widget>
+     <widget class="QPushButton" name="btn_del_os"><property name="geometry"><rect><x>320</x><y>200</y><width>120</width><height>35</height></rect></property><property name="text"><string>❌ APAGAR</string></property></widget>
+
+     <widget class="QTableWidget" name="grid_os"><property name="geometry"><rect><x>40</x><y>260</y><width>800</width><height>360</height></rect></property></widget>
+    </widget>
+
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
